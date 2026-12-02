@@ -17,11 +17,12 @@ Click the file for your computer in the newest version's row; no GitHub account 
 version's **release page** has all of its files, including the Python, C++ and R packages, and its
 installation notes.
 
-**Newest version: [b1.20261201.155323.490](https://github.com/sdscfsu/mgwr-app/releases/tag/b1.20261201.155323.490)**, published 2026-12-02.
+**Newest version: [b1.20261201.233625.498](https://github.com/sdscfsu/mgwr-app/releases/tag/b1.20261201.233625.498)**, published 2026-12-02.
 
 | Version | Published | Windows | Linux | macOS | Everything |
 |---|---|---|---|---|---|
-| **b1.20261201.155323.490** (newest) | 2026-12-02 | [Download (.zip, 531 MB)](https://github.com/sdscfsu/mgwr-app/releases/download/b1.20261201.155323.490/mgwr-app-b1.20261201.155323.490-windows-x64.zip) | [Download (.tar.gz, 570 MB)](https://github.com/sdscfsu/mgwr-app/releases/download/b1.20261201.155323.490/mgwr-app-b1.20261201.155323.490-linux-x64.tar.gz) | [Download (.tar.gz, 118 MB)](https://github.com/sdscfsu/mgwr-app/releases/download/b1.20261201.155323.490/mgwr-app-b1.20261201.155323.490-macos-arm64.tar.gz) | [Release page](https://github.com/sdscfsu/mgwr-app/releases/tag/b1.20261201.155323.490) |
+| **b1.20261201.233625.498** (newest) | 2026-12-02 | [Download (.zip, 531 MB)](https://github.com/sdscfsu/mgwr-app/releases/download/b1.20261201.233625.498/mgwr-app-b1.20261201.233625.498-windows-x64.zip) | [Download (.tar.gz, 570 MB)](https://github.com/sdscfsu/mgwr-app/releases/download/b1.20261201.233625.498/mgwr-app-b1.20261201.233625.498-linux-x64.tar.gz) | [Download (.tar.gz, 119 MB)](https://github.com/sdscfsu/mgwr-app/releases/download/b1.20261201.233625.498/mgwr-app-b1.20261201.233625.498-macos-arm64.tar.gz) | [Release page](https://github.com/sdscfsu/mgwr-app/releases/tag/b1.20261201.233625.498) |
+| b1.20261201.155323.490 | 2026-12-02 | [Download (.zip, 531 MB)](https://github.com/sdscfsu/mgwr-app/releases/download/b1.20261201.155323.490/mgwr-app-b1.20261201.155323.490-windows-x64.zip) | [Download (.tar.gz, 570 MB)](https://github.com/sdscfsu/mgwr-app/releases/download/b1.20261201.155323.490/mgwr-app-b1.20261201.155323.490-linux-x64.tar.gz) | [Download (.tar.gz, 118 MB)](https://github.com/sdscfsu/mgwr-app/releases/download/b1.20261201.155323.490/mgwr-app-b1.20261201.155323.490-macos-arm64.tar.gz) | [Release page](https://github.com/sdscfsu/mgwr-app/releases/tag/b1.20261201.155323.490) |
 
 ## Run
 
